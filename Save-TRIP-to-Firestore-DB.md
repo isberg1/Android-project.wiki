@@ -25,11 +25,15 @@ if (auth.getCurrentUser() != null) {
       // ************************************************************
       // When a trip is done:
 
+      // Set the end time of the trip.
+      long unixTimeEnd = System.currentTimeMillis() / 1000L;
+      trip.setEndTime(unixTimeEnd);
+
       // Update kms travelled from GPS.
       int kmsTravelled = 0;
       trip.setKMsTravelled(kmsTravelled);
 
-      // Update average speed form GPS.
+      // Update average speed from GPS.
       int averageSpeed = 0;
       trip.setAverageSpeed(averageSpeed);
 
