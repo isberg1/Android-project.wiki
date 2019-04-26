@@ -6,7 +6,7 @@ FirebaseAuth auth = FirebaseAuth.getInstance();
 if (auth.getCurrentUser() != null) {
 
       // ************************************************************
-      // When Trip a new trip is started:
+      // When a new trip is started:
 
       // Creates a new trip for the user.
       Trip trip = new Trip(auth.getCurrentUser().getUid());
